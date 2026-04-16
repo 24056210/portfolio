@@ -1,0 +1,23 @@
+<svg width="1600" height="1080" viewBox="0 0 1600 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1080" rx="52" fill="#F3EBE2"/>
+  <rect x="48" y="48" width="1504" height="984" rx="36" fill="url(#paint0_linear)"/>
+  <circle cx="1314" cy="906" r="228" fill="#FF6748" fill-opacity="0.32"/>
+  <circle cx="266" cy="250" r="190" fill="#214FFF" fill-opacity="0.16"/>
+  <path d="M356 256H1244C1277.14 256 1304 282.863 1304 316V742C1304 775.137 1277.14 802 1244 802H356C322.863 802 296 775.137 296 742V316C296 282.863 322.863 256 356 256Z" fill="white" fill-opacity="0.72"/>
+  <rect x="360" y="320" width="360" height="26" rx="13" fill="#214FFF"/>
+  <rect x="360" y="372" width="286" height="18" rx="9" fill="#09131F" fill-opacity="0.48"/>
+  <rect x="360" y="446" width="530" height="224" rx="28" fill="#09131F" fill-opacity="0.9"/>
+  <rect x="936" y="320" width="304" height="304" rx="34" fill="#D5FF56" fill-opacity="0.84"/>
+  <rect x="936" y="662" width="304" height="24" rx="12" fill="#09131F" fill-opacity="0.8"/>
+  <rect x="936" y="714" width="224" height="18" rx="9" fill="#09131F" fill-opacity="0.36"/>
+  <path d="M504 502C565.856 420.188 653.016 390.21 722 390.21C791.038 390.21 878.11 420.06 940 502" stroke="#09C5FF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M507 604C567.926 528.707 653.321 500.168 722 500.168C790.767 500.168 876.122 528.586 937 604" stroke="#FF6748" stroke-width="18" stroke-linecap="round"/>
+  <text x="118" y="148" fill="#09131F" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2">BibleAi</text>
+  <text x="980" y="148" fill="#09131F" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">CONTEXT-AWARE AI STUDY TOOL</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="48" y1="48" x2="1476" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7EE"/>
+      <stop offset="1" stop-color="#F0E7DD"/>
+    </linearGradient>
+  </defs>
+</svg>

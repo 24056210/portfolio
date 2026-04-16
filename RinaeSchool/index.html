@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rinae Vumbi | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="A cinematic one-page portfolio for Rinae Vumbi, a South African full stack developer building real-time products, AI-integrated tools, and visually rich digital experiences."
+    />
+    <meta name="theme-color" content="#f6f0e8" />
+    <meta property="og:title" content="Rinae Vumbi | Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Five years of product engineering across modern web, mobile, AI, automation, and legacy platform maintenance."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/rinae.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <div class="page-progress" aria-hidden="true">
+      <span class="page-progress__bar"></span>
+    </div>
+
+    <div class="cursor cursor--dot" aria-hidden="true"></div>
+    <div class="cursor cursor--ring" aria-hidden="true"></div>
+
+    <div class="app-intro" id="app-intro" aria-hidden="true">
+      <div class="app-intro__inner">
+        <p class="app-intro__eyebrow">Rinae Vumbi</p>
+        <div class="app-intro__line"></div>
+        <p class="app-intro__status">Loading a high-voltage portfolio experience</p>
+      </div>
+    </div>
+
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__grid"></div>
+      <span class="backdrop__orb backdrop__orb--one"></span>
+      <span class="backdrop__orb backdrop__orb--two"></span>
+      <span class="backdrop__orb backdrop__orb--three"></span>
+      <span class="backdrop__beam backdrop__beam--one"></span>
+      <span class="backdrop__beam backdrop__beam--two"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="topbar__brand magnetic" href="#home" aria-label="Go to top">
+        <span class="topbar__brand-mark">RV</span>
+        <span class="topbar__brand-text">Rinae Vumbi</span>
+      </a>
+
+      <button class="topbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#work">Work</a>
+        <a href="#lab">Lab</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="topbar__cta magnetic" href="https://wa.me/27815112726" target="_blank" rel="noreferrer">
+        WhatsApp
+      </a>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero__layout">
+          <div class="hero__copy">
+            <p class="eyebrow" data-reveal>
+              Pretoria / Limpopo / South Africa · Remote Worldwide
+            </p>
+
+            <h1 class="hero__title" data-title>
+              <span class="hero__title-line">Building</span>
+              <span class="hero__title-line hero__title-line--accent">full-stack systems</span>
+              <span class="hero__title-line">that feel alive.</span>
+            </h1>
+
+            <p class="hero__lede" data-reveal>
+              Five years deep into product engineering across modern web, mobile,
+              AI-assisted workflows, and battle-tested legacy platforms. I design,
+              build, refine, and ship digital products with both visual intent and
+              backend discipline.
+            </p>
+
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--primary magnetic" href="#work">See selected work</a>
+              <a class="btn btn--ghost magnetic" href="mailto:rvumbi499@gmail.com">Email me</a>
+            </div>
+
+            <ul class="hero__facts" data-reveal>
+              <li>Full Stack Developer with a designer-developer edge</li>
+              <li>React, Next.js, React Native, PHP, CodeIgniter, Yii2, Python</li>
+              <li>AI, automation, real-time systems, and production problem-solving</li>
+            </ul>
+          </div>
+
+          <aside class="hero__visual" data-reveal>
+            <div class="hero__portrait-shell" data-parallax>
+              <div class="hero__portrait-frame">
+                <img
+                  src="assets/images/rinae.png"
+                  alt="Portrait of Rinae Vumbi"
+                  class="hero__portrait"
+                />
+              </div>
+
+              <div class="hero__orbit hero__orbit--one"></div>
+              <div class="hero__orbit hero__orbit--two"></div>
+              <div class="hero__cards-row">
+                <div class="hero__card hero__card--top">
+                  <span class="hero__card-label">Current Focus</span>
+                  <strong>Real-time platforms</strong>
+                  <span>Next.js · Supabase · React Native</span>
+                </div>
+                <div class="hero__card hero__card--bottom">
+                  <span class="hero__card-label">Academic Track</span>
+                  <strong>BSc Computing</strong>
+                  <span>University of Venda (UNIVEN)</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="metrics" aria-label="Career highlights">
+          <article class="metric glass" data-reveal>
+            <p class="metric__value" data-count="5">5</p>
+            <p class="metric__label">Years building production software</p>
+          </article>
+          <article class="metric glass" data-reveal>
+            <p class="metric__value" data-count="2">2</p>
+            <p class="metric__label">Years in corporate delivery environments</p>
+          </article>
+          <article class="metric glass" data-reveal>
+            <p class="metric__value" data-count="3">3</p>
+            <p class="metric__label">Years across freelance and independent products</p>
+          </article>
+          <article class="metric glass" data-reveal>
+            <p class="metric__value">24/7</p>
+            <p class="metric__label">Curiosity for systems, product polish, and iteration</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="band section section--tight">
+        <div class="band__track">
+          <span>Next.js</span>
+          <span>React</span>
+          <span>Supabase</span>
+          <span>React Native</span>
+          <span>PHP</span>
+          <span>CodeIgniter</span>
+          <span>Yii2</span>
+          <span>Python</span>
+          <span>Tailwind CSS</span>
+          <span>MySQL</span>
+          <span>Automation</span>
+          <span>OpenAI</span>
+          <span>DeepSeek</span>
+        </div>
+        <div class="band__track band__track--alt" aria-hidden="true">
+          <span>Next.js</span>
+          <span>React</span>
+          <span>Supabase</span>
+          <span>React Native</span>
+          <span>PHP</span>
+          <span>CodeIgniter</span>
+          <span>Yii2</span>
+          <span>Python</span>
+          <span>Tailwind CSS</span>
+          <span>MySQL</span>
+          <span>Automation</span>
+          <span>OpenAI</span>
+          <span>DeepSeek</span>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Professional trajectory</p>
+          <h2>
+            A career built between<br />
+            <span>legacy reliability</span> and modern experimentation.
+          </h2>
+        </div>
+
+        <div class="story__layout">
+          <div class="story__intro glass" data-reveal>
+            <p>
+              I learned by shipping. Freelance work sharpened range, corporate work
+              sharpened delivery discipline, and ongoing academic study is adding
+              deeper systems thinking to both.
+            </p>
+            <a class="inline-link" href="https://rinae.co.za" target="_blank" rel="noreferrer">
+              Visit rinae.co.za
+            </a>
+          </div>
+
+          <div class="story__timeline">
+            <article class="timeline-card glass" data-reveal>
+              <p class="timeline-card__range">2023 — Present</p>
+              <h3>Squareflo New Media</h3>
+              <p class="timeline-card__role">Web Developer · Remote</p>
+              <p>
+                Maintaining and extending ChowLocal.com, shaping backend logic in PHP and
+                CodeIgniter, handling MySQL integrity, and supporting technical rebranding
+                across product surfaces.
+              </p>
+            </article>
+
+            <article class="timeline-card glass" data-reveal>
+              <p class="timeline-card__range">2024 · Mar — Sep</p>
+              <h3>Zilo Personalization</h3>
+              <p class="timeline-card__role">Full Stack Developer</p>
+              <p>
+                Developed full-stack applications using Yii2 and React Native, with a focus
+                on scalable features, mobile interfaces, and practical debugging under delivery pressure.
+              </p>
+            </article>
+
+            <article class="timeline-card glass" data-reveal>
+              <p class="timeline-card__range">2020 — Present</p>
+              <h3>Independent & Freelance</h3>
+              <p class="timeline-card__role">Product Builder</p>
+              <p>
+                Designing and deploying custom web, automation, and AI-supported products,
+                including IPRA-CINDER South Africa 2026, BibleAi, Superbest Seal, and a range of experimental showcases.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="capabilities section">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Dual-stack identity</p>
+          <h2>
+            One profile. Three operating modes.
+          </h2>
+        </div>
+
+        <div class="capabilities__grid">
+          <article class="capability glass" data-reveal>
+            <p class="capability__index">01</p>
+            <h3>Legacy Excellence</h3>
+            <p>
+              Production maintenance and platform stability for established products with
+              PHP, CodeIgniter, Yii2, SQL, and deeply practical debugging.
+            </p>
+            <ul>
+              <li>PHP architecture and API logic</li>
+              <li>MySQL data integrity and optimization</li>
+              <li>Corporate-grade maintenance discipline</li>
+            </ul>
+          </article>
+
+          <article class="capability glass" data-reveal>
+            <p class="capability__index">02</p>
+            <h3>Modern Reactive Products</h3>
+            <p>
+              Fast-moving interfaces with Next.js, React, React Native, Tailwind CSS,
+              Firebase, and Supabase for responsive experiences and real-time behavior.
+            </p>
+            <ul>
+              <li>SSR and SSG awareness</li>
+              <li>Realtime architecture with Supabase</li>
+              <li>Cross-platform mobile delivery</li>
+            </ul>
+          </article>
+
+          <article class="capability glass" data-reveal>
+            <p class="capability__index">03</p>
+            <h3>Intelligent Automation</h3>
+            <p>
+              Python-led tooling, automation, API orchestration, and AI integration for
+              products that solve higher-order business and research problems.
+            </p>
+            <ul>
+              <li>OpenAI and DeepSeek integration</li>
+              <li>Data parsing and workflow scripting</li>
+              <li>Business automation and insight tooling</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured section" id="work">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Selected work</p>
+          <h2>
+            Products that combine technical depth with a sharp visual point of view.
+          </h2>
+        </div>
+
+        <div class="project-stack">
+          <article class="project-card glass tilt-card" data-reveal>
+            <div class="project-card__media">
+              <img src="assets/images/projects/ipra-cinder-visual.svg" alt="IPRA-CINDER South Africa 2026 project artwork" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">International congress platform</p>
+              <h3>IPRA-CINDER South Africa 2026</h3>
+              <p>
+                A large-format congress platform for the XXIV IPRA-CINDER event in Cape Town,
+                designed to guide registrars, legal experts, and global delegates through themes,
+                deadlines, venue logistics, and registration pathways.
+              </p>
+              <ul class="project-card__tags">
+                <li>Conference Platform</li>
+                <li>Registration UX</li>
+                <li>Information Architecture</li>
+                <li>International Audience</li>
+              </ul>
+              <div class="project-card__links">
+                <a class="inline-link" href="https://ipra-cinder2026za.com" target="_blank" rel="noreferrer">Open live site</a>
+                <a class="inline-link" href="https://ipra-cinder2026za.com/registration.html" target="_blank" rel="noreferrer">View registration flow</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--reverse glass tilt-card" data-reveal>
+            <div class="project-card__media">
+              <img src="assets/images/projects/bibleai-visual.svg" alt="BibleAi project artwork" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">AI-assisted scripture study</p>
+              <h3>BibleAi</h3>
+              <p>
+                An intelligent study companion that pairs a Next.js interface with Python-based
+                AI orchestration to deliver context-aware explanations, study guidance, and structured insights.
+              </p>
+              <ul class="project-card__tags">
+                <li>Python</li>
+                <li>LLM Integration</li>
+                <li>Prompt Design</li>
+                <li>Product UX</li>
+              </ul>
+              <div class="project-card__links">
+                <a class="inline-link" href="https://rinae.co.za" target="_blank" rel="noreferrer">View portfolio hub</a>
+                <a class="inline-link" href="mailto:rvumbi499@gmail.com?subject=BibleAi%20Demo%20Request">Request demo access</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass tilt-card" data-reveal>
+            <div class="project-card__media">
+              <img src="assets/images/projects/superbestseal-visual.svg" alt="Superbest Seal project artwork" />
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">Conversion-first property services platform</p>
+              <h3>Superbest Seal</h3>
+              <p>
+                A lead-generating service website for a Gauteng painting and waterproofing brand,
+                structured around trust signals, quote capture, premium service positioning, and
+                proof across painting, roof work, damp proofing, and repairs.
+              </p>
+              <ul class="project-card__tags">
+                <li>Service Website</li>
+                <li>Quote Funnel</li>
+                <li>Trust Signals</li>
+                <li>Local Conversion UX</li>
+              </ul>
+              <div class="project-card__links">
+                <a class="inline-link" href="https://superbestseal.co.za" target="_blank" rel="noreferrer">Open live site</a>
+                <a class="inline-link" href="https://superbestseal.co.za/services.html" target="_blank" rel="noreferrer">Browse service stack</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lab section" id="lab">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Show offs / experimental lab</p>
+          <h2>
+            Small builds that prove range, velocity, and taste for technical play.
+          </h2>
+        </div>
+
+        <div class="lab__grid">
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-payment">
+              <div class="demo-card">
+                <div class="demo-card__chip"></div>
+                <p class="demo-card__number">4242 •••• •••• 1234</p>
+                <p class="demo-card__name">RINAE VUMBI</p>
+              </div>
+              <div class="demo-card__status">
+                <span class="demo-card__spinner"></span>
+                <span class="demo-card__label">Processing...</span>
+              </div>
+            </div>
+            <h3>Payment Integration</h3>
+            <p>Paystack-powered checkout logic and transaction flow prototyping.</p>
+          </article>
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-chat">
+              <div class="demo-chat__msg demo-chat__msg--bot">How can I help you today?</div>
+              <div class="demo-chat__msg demo-chat__msg--user">Tell me about React hooks</div>
+              <div class="demo-chat__msg demo-chat__msg--bot">
+                <span class="demo-chat__typing"><span></span><span></span><span></span></span>
+              </div>
+            </div>
+            <h3>AI Chat Assistant</h3>
+            <p>DeepSeek-driven conversational interfaces with real-time feel and prompt control.</p>
+          </article>
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-3d">
+              <div class="demo-cube">
+                <div class="demo-cube__face demo-cube__face--front">R</div>
+                <div class="demo-cube__face demo-cube__face--back">V</div>
+                <div class="demo-cube__face demo-cube__face--left">&lt;/&gt;</div>
+                <div class="demo-cube__face demo-cube__face--right">JS</div>
+                <div class="demo-cube__face demo-cube__face--top">AI</div>
+                <div class="demo-cube__face demo-cube__face--bottom">3D</div>
+              </div>
+            </div>
+            <h3>3D Experience</h3>
+            <p>Browser-native experimentation with Three.js, motion, and spatial storytelling.</p>
+          </article>
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-audio">
+              <div class="demo-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <h3>Audio Visualizer</h3>
+            <p>Web Audio API work that translates signal into live visual response.</p>
+          </article>
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-terminal">
+              <div class="demo-term__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="demo-term__body">
+                <p><span class="demo-term__prompt">$</span> <span class="demo-term__cmd" data-cmd="npm run build">npm run build</span></p>
+                <p class="demo-term__out">✓ Compiled successfully in 2.4s</p>
+                <p><span class="demo-term__prompt">$</span> <span class="demo-term__cursor">▋</span></p>
+              </div>
+            </div>
+            <h3>Terminal Emulator</h3>
+            <p>Command-inspired browser interaction patterns and interface logic.</p>
+          </article>
+          <article class="lab-card glass" data-reveal>
+            <div class="lab-card__demo lab-demo-rebrand">
+              <div class="demo-rebrand__swatch demo-rebrand__swatch--a"></div>
+              <div class="demo-rebrand__swatch demo-rebrand__swatch--b"></div>
+              <div class="demo-rebrand__swatch demo-rebrand__swatch--c"></div>
+              <div class="demo-rebrand__swatch demo-rebrand__swatch--d"></div>
+            </div>
+            <h3>Technical Rebranding</h3>
+            <p>Visual refreshes supported by real code changes, not surface-level design swaps.</p>
+          </article>
+        </div>
+
+        <div class="lab__marquee">
+          <div class="lab__marquee-track">
+            <span>Designer + Developer</span>
+            <span>Realtime Systems</span>
+            <span>AI Integration</span>
+            <span>Cross-Platform Mobile</span>
+            <span>Creative Frontend</span>
+            <span>Automation Workflows</span>
+            <span>Legacy Platform Care</span>
+          </div>
+          <div class="lab__marquee-track lab__marquee-track--alt" aria-hidden="true">
+            <span>Designer + Developer</span>
+            <span>Realtime Systems</span>
+            <span>AI Integration</span>
+            <span>Cross-Platform Mobile</span>
+            <span>Creative Frontend</span>
+            <span>Automation Workflows</span>
+            <span>Legacy Platform Care</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="community section">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Community / rigor</p>
+          <h2>
+            Not just shipping products. Also tracing failures to the source.
+          </h2>
+        </div>
+
+        <div class="community__grid">
+          <article class="community-card glass" data-reveal>
+            <p class="community-card__eyebrow">Open-source debugging</p>
+            <h3>Appwrite Issue #8638</h3>
+            <p>
+              A detailed reproduction of a storage upload timeout inside a function execution,
+              showing multipart request parsing, temporary file handling, and clear fault isolation.
+            </p>
+            <a
+              class="inline-link"
+              href="https://github.com/appwrite/appwrite/issues/8638"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Read the bug report
+            </a>
+          </article>
+
+          <article class="community-card glass" data-reveal>
+            <p class="community-card__eyebrow">Thought leadership</p>
+            <h3>LinkedIn presence</h3>
+            <p>
+              Active technical writing around Next.js, AI, frontend craft, and the discipline
+              of continuous learning inside a fast-changing software landscape.
+            </p>
+            <a
+              class="inline-link"
+              href="https://www.linkedin.com/in/rinae-vumbi-1a096b197/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Explore LinkedIn
+            </a>
+          </article>
+
+          <article class="community-card glass" data-reveal>
+            <p class="community-card__eyebrow">Code footprint</p>
+            <h3>GitHub</h3>
+            <p>
+              Public repositories, issue activity, and a record of projects spanning frontend,
+              backend, mobile, and exploratory product work.
+            </p>
+            <a class="inline-link" href="https://github.com/rinae-del" target="_blank" rel="noreferrer">
+              Visit GitHub
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="education section">
+        <div class="education__panel glass" data-reveal>
+          <div>
+            <p class="eyebrow">Academic foundation</p>
+            <h2>Self-taught drive, formalized with computing study.</h2>
+          </div>
+          <div class="education__meta">
+            <p>
+              Currently pursuing a BSc in Computing at the University of Venda (UNIVEN),
+              deepening practical experience with theory in software engineering, data structures,
+              and systems analysis.
+            </p>
+            <p>
+              The result is a profile that can shift from visual experimentation to durable systems thinking without losing product intuition.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="contact__panel glass" data-reveal>
+          <p class="eyebrow">Let’s build something with presence</p>
+          <h2>
+            Looking for products that need strong engineering,
+            visual confidence, and a developer who can move between both.
+          </h2>
+
+          <div class="contact__grid">
+            <a class="contact__item magnetic" href="mailto:rvumbi499@gmail.com">
+              <span class="contact__label">Email</span>
+              <strong>rvumbi499@gmail.com</strong>
+            </a>
+            <a class="contact__item magnetic" href="https://wa.me/27815112726" target="_blank" rel="noreferrer">
+              <span class="contact__label">Phone / WhatsApp</span>
+              <strong>+27 81 511 2726</strong>
+            </a>
+            <a class="contact__item magnetic" href="https://rinae.co.za" target="_blank" rel="noreferrer">
+              <span class="contact__label">Portfolio Hub</span>
+              <strong>rinae.co.za</strong>
+            </a>
+            <a class="contact__item magnetic" href="https://github.com/rinae-del" target="_blank" rel="noreferrer">
+              <span class="contact__label">GitHub</span>
+              <strong>github.com/rinae-del</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section section--tight">
+      <p>Rinae Vumbi · Full Stack Developer · Pretoria / Limpopo / Remote Worldwide</p>
+      <p>Built for strong visuals, smooth motion, and sharp technical storytelling.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

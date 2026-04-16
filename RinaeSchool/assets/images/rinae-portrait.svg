@@ -1,0 +1,22 @@
+<svg width="1100" height="1360" viewBox="0 0 1100 1360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="1360" rx="56" fill="#F6F0E8"/>
+  <rect x="24" y="24" width="1052" height="1312" rx="40" fill="url(#paint0_linear)"/>
+  <circle cx="860" cy="310" r="240" fill="#09C5FF" fill-opacity="0.2"/>
+  <circle cx="280" cy="1140" r="220" fill="#D5FF56" fill-opacity="0.28"/>
+  <circle cx="180" cy="220" r="160" fill="#FF6748" fill-opacity="0.3"/>
+  <path d="M322 1148C322 1002.4 440.4 884 586 884C731.6 884 850 1002.4 850 1148V1184H322V1148Z" fill="#09131F" fill-opacity="0.9"/>
+  <circle cx="586" cy="664" r="214" fill="#09131F" fill-opacity="0.92"/>
+  <path d="M430 640C430 546.112 506.112 470 600 470H634C727.888 470 804 546.112 804 640V722H430V640Z" fill="#FF6748" fill-opacity="0.78"/>
+  <rect x="106" y="98" width="260" height="82" rx="41" fill="white" fill-opacity="0.75"/>
+  <text x="146" y="148" fill="#09131F" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="3">PORTRAIT SLOT</text>
+  <rect x="672" y="1080" width="268" height="92" rx="24" fill="white" fill-opacity="0.74"/>
+  <text x="712" y="1136" fill="#09131F" font-family="Arial, sans-serif" font-size="30" font-weight="700">Rinae Vumbi</text>
+  <text x="352" y="1258" fill="#09131F" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="7">REPLACE WITH YOUR PHOTO</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="110" y1="80" x2="1002" y2="1264" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="0.5" stop-color="#F4EDE5"/>
+      <stop offset="1" stop-color="#ECE4DB"/>
+    </linearGradient>
+  </defs>
+</svg>

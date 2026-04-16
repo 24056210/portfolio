@@ -1,0 +1,28 @@
+<svg width="1600" height="1080" viewBox="0 0 1600 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1080" rx="52" fill="#F4EDE4"/>
+  <rect x="48" y="48" width="1504" height="984" rx="38" fill="url(#paint0_linear)"/>
+  <circle cx="1244" cy="238" r="188" fill="#19C4FF" fill-opacity="0.16"/>
+  <circle cx="260" cy="848" r="238" fill="#FF7A4C" fill-opacity="0.26"/>
+  <rect x="154" y="170" width="1292" height="742" rx="42" fill="#FFFFFF" fill-opacity="0.42"/>
+  <rect x="238" y="246" width="444" height="574" rx="34" fill="#101A27" fill-opacity="0.92"/>
+  <rect x="738" y="246" width="622" height="154" rx="30" fill="#FFFFFF" fill-opacity="0.62"/>
+  <rect x="738" y="436" width="288" height="174" rx="28" fill="#FF7A4C" fill-opacity="0.92"/>
+  <rect x="1072" y="436" width="288" height="174" rx="28" fill="#19C4FF" fill-opacity="0.84"/>
+  <rect x="738" y="648" width="622" height="172" rx="30" fill="#FFFFFF" fill-opacity="0.62"/>
+  <path d="M320 630V472L458 360L598 472V630" stroke="#F6F0E8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M402 630V534H516V630" stroke="#F6F0E8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="802" y="308" width="316" height="24" rx="12" fill="#101A27"/>
+  <rect x="802" y="356" width="246" height="16" rx="8" fill="#101A27" fill-opacity="0.42"/>
+  <text x="150" y="100" fill="#101A27" font-family="Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Superbest Seal</text>
+  <text x="150" y="140" fill="#101A27" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">PAINTING · WATERPROOFING · REPAIRS</text>
+  <text x="814" y="540" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">35+ YEARS</text>
+  <text x="1132" y="540" fill="#0E1726" font-family="Arial, sans-serif" font-size="30" font-weight="700">1,500+ JOBS</text>
+  <text x="806" y="720" fill="#101A27" font-family="Arial, sans-serif" font-size="22" font-weight="700">Quote-driven service pages,</text>
+  <text x="806" y="752" fill="#101A27" font-family="Arial, sans-serif" font-size="22" font-weight="700">testimonial trust &amp; local UX</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="56" y1="48" x2="1498" y2="1034" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7EF"/>
+      <stop offset="1" stop-color="#EFE7DE"/>
+    </linearGradient>
+  </defs>
+</svg>
